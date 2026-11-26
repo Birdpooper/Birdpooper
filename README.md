@@ -4,8 +4,8 @@
 
 **Developer • Builder • Tech Enthusiast**
 
-[![Website](https://shields.io)](https://sanjitsingh.com.np)
-[![GitHub](https://shields.io)](https://github.com/Birdpooper)
+[![Website]([https://shields.io](https://img.shields.io/badge/personal-website-blue))](https://sanjitsingh.com.np)
+[![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Birdpooper)
 
 </div>
 
@@ -30,7 +30,7 @@
 | Project | Description | Live Link |
 | :--- | :--- | :--- |
 | **Personal Portfolio** | My main developer portfolio and project hub | [sanjitsingh.com.np](https://sanjitsingh.com.np) |
-| **Project 1** *(Coming Soon)* | Next project currently in the works | `sanjitsingh.com.np/sitename1` |
+| **Project 1** *(Coming Soon)* | Next project currently in the works | `sanjitsingh.com.np/` |
 
 ---
 
