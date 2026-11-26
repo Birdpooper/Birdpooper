@@ -4,7 +4,7 @@
 
 **Developer • Builder • Tech Enthusiast**
 
-[![Website]([https://shields.io](https://img.shields.io/badge/personal-website-blue))](https://sanjitsingh.com.np)
+[![Website](https://img.shields.io/badge/personal-website-blue)](https://sanjitsingh.com.np)
 [![GitHub](https://img.shields.io/badge/github-repo-blue?logo=github)](https://github.com/Birdpooper)
 
 </div>
